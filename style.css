@@ -1,0 +1,26 @@
+body {
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+  font-family: 'Poppins';
+  color: white;
+}
+
+.card {
+  background: #2f2f4f;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.card-balance { background: linear-gradient(135deg,#00c6ff,#0072ff);}
+.card-income { background: linear-gradient(135deg,#00b09b,#96c93d);}
+.card-expense { background: linear-gradient(135deg,#ff416c,#ff4b2b);}
+
+.list-group-item {
+  background: #44446a;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
